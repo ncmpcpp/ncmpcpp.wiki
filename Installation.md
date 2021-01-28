@@ -11,5 +11,4 @@ zypper in ncmpcpp
 
 ```
 sudo eopkg install ncmpcpp
-
 ```
