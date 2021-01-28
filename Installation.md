@@ -5,3 +5,11 @@ zypper ar http://download.opensuse.org/repositories/multimedia:/apps/openSUSE_Tu
 zypper ref
 zypper in ncmpcpp
 ```
+
+`ncmpcpp` can be installed on Solus using the following command
+
+
+```
+sudo eopkg install ncmpcpp
+
+```
