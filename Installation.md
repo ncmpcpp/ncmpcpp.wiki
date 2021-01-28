@@ -6,7 +6,7 @@ zypper ref
 zypper in ncmpcpp
 ```
 
-`ncmpcpp` can be installed on Solus using the following command
+`ncmpcpp` can be installed on Solus using the following command:
 
 
 ```
