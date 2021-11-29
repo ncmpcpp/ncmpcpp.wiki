@@ -1,5 +1,3 @@
-## Installation
-
 |Distribution|How to install <code>ncmpcpp</code>|
 |----|----|
 |openSUSE Tumbleweed|<pre> zypper ar http://download.opensuse.org/repositories/multimedia:/apps/openSUSE_Tumbleweed/multimedia:apps.repo <br> zypper ref <br> zypper in ncmpcpp <br> </pre>|
