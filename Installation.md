@@ -1,14 +1,8 @@
-`ncmpcpp` can be installed on openSUSE Tumbleweed using the following:
+## Installation
 
-```
-zypper ar http://download.opensuse.org/repositories/multimedia:/apps/openSUSE_Tumbleweed/multimedia:apps.repo
-zypper ref
-zypper in ncmpcpp
-```
-
-`ncmpcpp` can be installed on Solus using the following command:
-
-
-```
-sudo eopkg install ncmpcpp
-```
+|Distribution|How to install <code>ncmpcpp</code>|
+|----|----|
+|openSUSE Tumbleweed|<pre> zypper ar http://download.opensuse.org/repositories/multimedia:/apps/openSUSE_Tumbleweed/multimedia:apps.repo <br> zypper ref <br> zypper in ncmpcpp <br> </pre>|
+|Solus|<pre>sudo eopkg install ncmpcpp</pre>|
+|Arch Linux|<pre>sudo pacman -S ncmpcpp</pre>|
+|Fedora Linux|<pre>sudo dnf install ncmpcpp</pre>|
